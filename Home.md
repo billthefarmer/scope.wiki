@@ -28,7 +28,6 @@ Android Oscilloscope
  *  **Bright line** Defeats the sync and single shot
  *  **Single shot** Touch the trigger icon to get a trace
  *  **Trigger** Touch for a trace
- *  **Sync polarity** Reverses the sync polarity
  *  **Timebase** Drops a submenu of timebase timings
  *  **Storage** Does not clear the display between traces
  *  **Clear** Clears the display
@@ -66,5 +65,6 @@ release the lock.
 
 ###Settings
 The input source may be selected. Some of the selections will not be
-available, depending on the device. The about item shows the version
+available, depending on the device. The screen option will stop the
+screen turning off. The about item shows the version
 and copyright.
