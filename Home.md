@@ -5,13 +5,9 @@ Android Oscilloscope
 
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Scope.png)
 
-![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Scope-large.png)
-
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Scope-small.png)
 
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Spectrum.png)
-
-![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Spectrum-large.png)
 
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Spectrum-small.png)
 
