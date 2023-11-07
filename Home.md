@@ -1,7 +1,7 @@
 Introduction
 ============
 
-Android Oscilloscope
+Android Audio Oscilloscope
 
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Scope.png)
 
@@ -40,7 +40,7 @@ of the device.
 ### Oscilloscope
 Touching the display will produce a vertical index line, which will
 show the value at that point. The value is arbitrary, as there is
-automatic gain control on the input so the trace does not get
+automatic gain control on the audio input so the trace does not get
 clipped. The position of the index can be finely adjusted by rolling
 the finger tip. The index can be removed by swiping it off to the
 left, or touching the Start icon.
@@ -61,6 +61,6 @@ toolbar. Touch it again to release the lock. To display the help
 screen, touch the help icon.
 
 ### Settings
-The input source may be selected. Some of the selections will not be
+The audio input source may be selected. Some of the selections will not be
 available, depending on the device. The screen option will stop the
 screen turning off. The about item shows the version and copyright.
